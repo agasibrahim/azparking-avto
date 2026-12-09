@@ -99,7 +99,7 @@ Aşağıdakı 4 linki iPhone-da aç və hər birində **Qısayol əlavə et** d�
 |---|---|---|
 | **Parklanmanı başlat** | Zonanı oxuyur, 1181-ə SMS göndərir | [Əlavə et](https://www.icloud.com/shortcuts/b9e75ea4add5490eacdc4c6fa516b94f) |
 | **Parklanmanı bitir** | 1181-ə `SON` göndərir | [Əlavə et](https://www.icloud.com/shortcuts/696302551392497f93dd946723281203) |
-| **Maşın qoşuldu** | Qayıdanda «bitirmisən?» soruşur | [Əlavə et](https://www.icloud.com/shortcuts/0371ce6f19064b359a1d8b5f007d7440) |
+| **Maşın qoşuldu** | Qayıdanda «bitirmisən?» soruşur | [Əlavə et](https://www.icloud.com/shortcuts/915ded4584de4fc592b51218574a3c98) |
 | **1181 cavabı** | 1181-dən gələn SMS-i skriptə ötürür | [Əlavə et](https://www.icloud.com/shortcuts/aa08cf440b3c4174bb9ae496d04b5180) |
 
 > «Parklanmanı başlat» adı dəqiq belə qalmalıdır. «Başladıla bilmədi» bildirişinə toxunanda skript bu qısayolu adı ilə yenidən işə salır.
