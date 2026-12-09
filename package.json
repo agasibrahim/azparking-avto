@@ -1,0 +1,7 @@
+{
+  "name": "azparking-avto",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/run.mjs" },
+  "devDependencies": { "pngjs": "^7.0.0", "jpeg-js": "^0.4.4" }
+}
