@@ -99,8 +99,8 @@ Aşağıdakı 4 linki iPhone-da aç və hər birində **Qısayol əlavə et** d�
 |---|---|---|
 | **Parklanmanı başlat** | Zonanı oxuyur, 1181-ə SMS göndərir | [Əlavə et](https://www.icloud.com/shortcuts/b9e75ea4add5490eacdc4c6fa516b94f) |
 | **Parklanmanı bitir** | 1181-ə `SON` göndərir | [Əlavə et](https://www.icloud.com/shortcuts/696302551392497f93dd946723281203) |
-| **Maşın qoşuldu** | Qayıdanda «bitirmisən?» soruşur | [Əlavə et](https://www.icloud.com/shortcuts/915ded4584de4fc592b51218574a3c98) |
-| **1181 cavabı** | 1181-dən gələn SMS-i skriptə ötürür | [Əlavə et](https://www.icloud.com/shortcuts/aa08cf440b3c4174bb9ae496d04b5180) |
+| **Maşın qoşuldu** | Qayıdanda «bitirmisən?» soruşur | [Əlavə et](https://www.icloud.com/shortcuts/4b16648f4fef412cbb28941e948e4ffe) |
+| **1181 cavabı** | 1181-dən gələn SMS-i skriptə ötürür | [Əlavə et](https://www.icloud.com/shortcuts/b37fc59931bc44d4b5f2aa760519711b) |
 
 > «Parklanmanı başlat» adı dəqiq belə qalmalıdır. «Başladıla bilmədi» bildirişinə toxunanda skript bu qısayolu adı ilə yenidən işə salır.
 
@@ -108,18 +108,28 @@ Aşağıdakı 4 linki iPhone-da aç və hər birində **Qısayol əlavə et** d�
 «Scriptable-a məlumat ötürülsün?» kimi suallar verəcək. Hamısına **Həmişə icazə ver** de. Kilid ekranında bu suallar görünmür
 və qısayol yarıda qalır.
 
-### 5. Avtomatlaşdırmaları qur
-Avtomatlaşdırmalar iCloud linki ilə paylaşıla bilmir, ona görə də onları hər kəs özü qurmalıdır. Hər biri yalnız bir addımdır.
+### 5. Avtomatlaşdırmalarda öz maşınını seç
+Avtomatlaşdırmalar qısayollarla birlikdə gəlir. Sən yalnız Bluetooth cihazını dəyişməlisən, çünki hər maşının adı fərqlidir.
 
-Qısayollar → **Avtomatlaşdırma** → **+** → (iOS 26-da axtarış qutusunun altındakı **Avtomatlaşdırma** düyməsi):
+1. Qısayollar → **Parklanmanı başlat** → **⋯**. Ən yuxarıda `When BMW 21734 is Disconnected` yazılıb.
+   **BMW 21734** yazısına toxun və **öz maşınını** seç. (Maşın siyahıda yoxdursa, əvvəlcə telefonu ona Bluetooth ilə bir dəfə qoş.)
+2. **Maşın qoşuldu** qısayolunda da eynisini et (`Connected`).
+3. Hər üç qısayolda (**Parklanmanı başlat**, **Maşın qoşuldu**, **1181 cavabı**) yuxarıdakı blokda **Automation** açıq,
+   **Confirm Before Run** isə söndürülmüş olmalıdır.
 
-| Tətik (trigger) | Şərt | Addım: Run Shortcut |
-|---|---|---|
-| **Bluetooth** | Öz maşının cihazı → **Ayrılanda (Disconnected)** | Parklanmanı başlat |
-| **Bluetooth** | Öz maşının cihazı → **Qoşulanda (Connected)** | Maşın qoşuldu |
-| **Mesaj (Message)** | Göndərən (Sender): **1181** | 1181 cavabı, giriş (Input) = **Mesaj (Message)** |
+Qısayollar → **Avtomatlaşdırma** bölməsində 3 sətir görünməlidir:
 
-Hər birində **Dərhal işə sal (Run Immediately)** seç və **Run-dan əvvəl təsdiq et**-i söndür. Əks halda hər dəfə səndən soruşacaq.
+| Tətik | Qısayol |
+|---|---|
+| Maşının Bluetooth-u **ayrılanda (Disconnected)** | Parklanmanı başlat |
+| Maşının Bluetooth-u **qoşulanda (Connected)** | Maşın qoşuldu |
+| **1181**-dən mesaj gələndə | 1181 cavabı |
+
+<details>
+<summary>Biri görünmürsə (məsələn, köhnə iOS-da), onu əllə əlavə et</summary>
+
+Həmin qısayolu aç → aşağıdakı axtarış qutusunun altında **Automation** → cədvəldəki tətiyi seç → **Confirm Before Run**-ı söndür.
+</details>
 
 İstəyə bağlı: Parametrlər → Əlçatımlılıq → Toxunma → **Arxaya toxunma (Back Tap)** → İki dəfə toxunma → **Parklanmanı başlat**.
 Telefonun arxasına iki dəfə vurmaqla əllə də başlatmaq olur.
@@ -173,10 +183,10 @@ açıq qeydi sıfırlamaq, tənzimləmələr.
 
 | Problem | Yoxla |
 |---|---|
-| Heç nə olmur | Avtomatlaşdırmada **Dərhal işə sal** seçilibmi? Bluetooth cihazı düzgündürmü? |
+| Heç nə olmur | Qısayolun yuxarısında **Automation** açıqdırmı, **Confirm Before Run** söndürülübmü? Bluetooth cihazı öz maşınındırmı? |
 | «Azparking tapılmadı» | Scriptable-da skriptin adı dəqiq `Azparking`-dirmi? |
 | SMS getmir | Qısayolu kilidi açıq telefonda bir dəfə ▶ ilə işə sal və icazələri ver |
-| 1181 cavabını görmür | «1181 cavabı» avtomatlaşdırmasında giriş = **Mesaj** seçilibmi? Scriptable → «1181-dən gələn son cavablar» |
+| 1181 cavabını görmür | «1181 cavabı» qısayolunda **Automation** açıqdırmı? Scriptable → «1181-dən gələn son cavablar» |
 | Səhv zona | Scriptable → «Ekran şəkli ilə test et» |
 | Nə baş verdiyini bilmirəm | Scriptable → Azparking → **Hadisə jurnalı** |
 
