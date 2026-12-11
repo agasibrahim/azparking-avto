@@ -131,8 +131,12 @@ Qısayollar → **Avtomatlaşdırma** bölməsində 3 sətir görünməlidir:
 Həmin qısayolu aç → aşağıdakı axtarış qutusunun altında **Automation** → cədvəldəki tətiyi seç → **Confirm Before Run**-ı söndür.
 </details>
 
-İstəyə bağlı: Parametrlər → Əlçatımlılıq → Toxunma → **Arxaya toxunma (Back Tap)** → İki dəfə toxunma → **Parklanmanı başlat**.
-Telefonun arxasına iki dəfə vurmaqla əllə də başlatmaq olur.
+#### İstəyə bağlı: telefonun arxasına iki dəfə vuraraq başlat (Back Tap)
+Bluetooth-u olmayan maşın və ya sınaq üçün rahatdır. Linklə gəlmir, bir dəfə əllə açılır:
+
+1. **Parametrlər (Settings)** → **Əlçatımlılıq (Accessibility)** → **Toxunma (Touch)** → ən aşağıda **Back Tap**
+2. **İki dəfə toxunma (Double Tap)** → siyahıda **Shortcuts** başlığı altında **Parklanmanı başlat**
+3. Telefonun kilidi açıq ikən arxasına iki dəfə cəld vur.
 
 ### 6. Bildirişləri qalıcı et (vacib)
 Parametrlər → Bildirişlər → **Scriptable** → Banner üslubu: **Qalıcı (Persistent)**.
@@ -144,6 +148,11 @@ Bu, iOS-un qaydasıdır, dəyişdirmək mümkün deyil.
 1. AzParking-i aç və zonalar siyahısı görünəndə **ekran şəkli** çək.
 2. Scriptable → Azparking → **Ekran şəkli ilə test et** → həmin şəkli seç.
 3. Nəticədə ilk zonanın nömrəsini və məsafəni düzgün görməlisən, məsələn `P11200 · 407 m`.
+
+**Pulsuz tam sınaq:** ödənişli zonadan **300 m-dən uzaqda** olanda **Parklanmanı başlat**-ı işə sal. AzParking açılır,
+zona oxunur, amma məsafə böyük olduğu üçün SMS **getmir**. Yəni hər şey işləyir və pul çıxılmır.
+
+> ⚠️ Ödənişli saatda, zonaya 100 m-dən yaxın sınasan, 1181-ə **həqiqi SMS gedər** və balansdan pul çıxılar.
 
 Səhv oxuyursa, [issue aç](../../issues) və ekran şəklini əlavə et (xəritə hissəsini gizlət). Skript indiyədək yalnız bir iPhone
 modelində (ekran eni 1170 px) sınanıb.
@@ -187,6 +196,8 @@ açıq qeydi sıfırlamaq, tənzimləmələr.
 | «Azparking tapılmadı» | Scriptable-da skriptin adı dəqiq `Azparking`-dirmi? |
 | SMS getmir | Qısayolu kilidi açıq telefonda bir dəfə ▶ ilə işə sal və icazələri ver |
 | 1181 cavabını görmür | «1181 cavabı» qısayolunda **Automation** açıqdırmı? Scriptable → «1181-dən gələn son cavablar» |
+| Qısayol işlədi, amma parklanma başlamadı | Zona 100 m-dən uzaqdırsa və ya pulsuz saatdırsa, bu normaldır |
+| Qısayolu yenidən əlavə edəndə adı dəyişdi | Əvvəl köhnəsini sil, sonra linkdən yenidən əlavə et |
 | Səhv zona | Scriptable → «Ekran şəkli ilə test et» |
 | Nə baş verdiyini bilmirəm | Scriptable → Azparking → **Hadisə jurnalı** |
 
