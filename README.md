@@ -92,6 +92,11 @@ Sonra **bildiriş icazəsi** istəyəcək → **İcazə ver**. Bildirişlər bu 
 
 Sonradan dəyişmək üçün: Scriptable → Azparking → **Tənzimləmələr (nömrə / operator)**.
 
+> **Qeyd — iCloud Drive:** Skript məlumatlarını iCloud Drive-da (`Scriptable/azparking-data.json`) saxlayır.
+> «iCloud is not supported» xətası çıxarsa: Parametrlər → adın → iCloud → **Drive** → **Bu iPhone-u sinxronlaşdır
+> (Sync this iPhone)** açıq olsun və tətbiqlər siyahısında **Scriptable** açılsın. Sonra Scriptable-ı bağlayıb yenidən aç.
+> Bu seçim Parametrlər → Scriptable səhifəsində yoxdur.
+
 ### 4. Qısayolları əlavə et
 Aşağıdakı 4 linki iPhone-da aç və hər birində **Qısayol əlavə et** düyməsinə bas. **Adları dəyişmə.**
 
